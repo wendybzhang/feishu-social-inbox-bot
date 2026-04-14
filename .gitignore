@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+data/*.json
+data/*.log
+data/*.sqlite
+raw/
+assets/
+local_data/
+*.pyc
